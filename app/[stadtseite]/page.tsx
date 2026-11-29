@@ -186,6 +186,13 @@ export default async function CityPage({ params }: PageProps) {
           addressRegion: "NRW",
           addressCountry: "DE",
         },
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: contact.openingHours.days,
+          opens: contact.openingHours.opens,
+          closes: contact.openingHours.closes,
+        },
+        foundingDate: contact.foundingDate,
       },
       areaServed: { "@type": "City", name: page.stadt },
       description: page.seoDescription,

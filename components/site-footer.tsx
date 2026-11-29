@@ -1,6 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
-import { Mail, Phone, Smartphone, MapPin } from "lucide-react"
+import { Mail, Phone, Smartphone, MapPin, Clock } from "lucide-react"
 import { topLevelServices } from "@/lib/services"
 import { contact } from "@/lib/contact"
 import { SeoCities } from "@/components/seo-cities"
@@ -116,6 +116,14 @@ export function SiteFooter() {
                     {contact.address.street}
                     <br />
                     {contact.address.zip} {contact.address.city}
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[color:var(--brand-drop)]" />
+                  <span>
+                    {contact.openingHoursText}
+                    <br />
+                    Seit 2020 in Dortmund
                   </span>
                 </li>
               </ul>

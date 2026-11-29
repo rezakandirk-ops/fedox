@@ -13,6 +13,14 @@ export const contact = {
     zip: "44143",
     city: "Dortmund",
   },
+  // Vom Kunden per WhatsApp bestaetigt 29.11.2026, gleich im Google-Unternehmensprofil
+  openingHoursText: "Mo bis So 06:00 bis 19:00 Uhr",
+  openingHours: {
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "06:00",
+    closes: "19:00",
+  },
+  foundingDate: "2020-09-30",
 } as const
 
 export type Contact = typeof contact
